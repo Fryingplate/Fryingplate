@@ -8,9 +8,9 @@
 
 - 🌱 I’m currently learning **Golang** to make Scalable Backend
 
-- 👯 I’m looking to collaborate on **Cloud SAP ABAP MM**
+- 👯 I’m looking to collaborate on **SAP ABAP**
 
-- 💬 Ask me about **Cloud SAP ABAP MM**
+- 💬 Ask me about **Go SAP ABAP**
 
 
 
